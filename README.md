@@ -53,4 +53,4 @@ make clean    # hapus hasil build
 Tanpa `make`: `g++ -std=c++11 src/*.cpp -o fasttrack`
 
 ## Video Presentasi
-(tempel link YouTube di sini)
+https://youtu.be/sm6xEGGvxPc?si=ULQcxx1iRGaB8_kv
